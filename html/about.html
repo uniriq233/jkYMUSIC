@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 - jkYMUSIC</title>
+  <link rel="stylesheet" href="/jkYMUSIC/css/about.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/base.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/common.css">
+  <link rel="stylesheet icon" href="/jkYMUSIC/favicon.ico" type="image/x-icon">
+  <link rel='stylesheet' href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+</head>
+
+<body>
+  <!-- 新增底层灰色背景层 -->
+  <div id="bg-layer"></div>
+  <!-- 光斑元素 -->
+  <div id="light-circle"></div>
+
+  <!-- 头部 -->
+  <header id="header">
+    <div class="logo">
+      <h1>jkYMUSIC</h1>
+    </div>
+
+    <!-- 导航 -->
+    <nav>
+      <input type="radio" name="tab" id="home">
+      <input type="radio" name="tab" id="comment">
+      <input type="radio" name="tab" id="envelope">
+      <input type="radio" name="tab" id="heart">
+      <input type="radio" name="tab" id="info">
+      <input type="radio" name="tab" id="user">
+      <label for="home" class="home" onclick="location.href='/jkYMUSIC/index.html';">
+        <a href="/jkYMUSIC/index.html" data-page="index.html"><i class="fa fa-home" aria-hidden="true"></i>首页</a>
+      </label>
+      <label for="comment" class="comment" onclick="location.href='/jkYMUSIC/html/home.html';">
+        <a href="/jkYMUSIC/html/home.html" data-page="home.html"><i class="fa fa-comment" aria-hidden="true"></i>主页</a>
+      </label>
+      <label for="envelope" class="envelope" onclick="location.href='/jkYMUSIC/html/detail1.html';">
+        <a href="/jkYMUSIC/html/detail1.html" data-page="detail.html"><i class="fa fa-envelope"
+            aria-hidden="true"></i>详情</a>
+      </label>
+      <label for="heart" class="heart" onclick="location.href='/jkYMUSIC/html/like.html';">
+        <a href="/jkYMUSIC/html/like.html" data-page="like.html"><i class="fa fa-heart" aria-hidden="true"></i>喜欢</a>
+      </label>
+      <label for="info" class="info" onclick="location.href='/jkYMUSIC/html/about.html';">
+        <a href="/jkYMUSIC/html/about.html" data-page="about.html"><i class="fa fa-info-circle"
+            aria-hidden="true"></i>关于</a>
+      </label>
+      <label for="user" class="user" id="loginLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>登录</a>
+      </label>
+      <label for="user" class="user" id="logoutLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>退出登录</a>
+      </label>
+      <div class="tab"></div>
+    </nav>
+
+  </header>
+
+  <div class="about">
+    <h1>关于页</h1>
+    <p>姓名：<i>杨竟凯</i></p>
+    <p>班级：<i>软工2409</i></p>
+    <p>音频来源：<i>https://www.buguyy.top/</i></p>
+    <p>图片来源：<i>https://huaban.com/discovery</i></p>
+    <p>版本号：<i>jkYMUSIC v1.0.0</i></p>
+    <p>发布时间：<i>2025.9.14</i></p>
+  </div>
+
+  <script src="/jkYMUSIC/js/common.js"></script>
+  <script src="/jkYMUSIC/js/about.js"></script>
+</body>
+
+</html>

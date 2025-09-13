@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <title>首页 - jkYMUSIC</title>
+  <link rel="stylesheet" href="/jkYMUSIC/css/base.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/common.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/index.css">
+  <link rel="stylesheet icon" href="/jkYMUSIC/favicon.ico" type="image/x-icon">
+  <link rel='stylesheet' href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+
+</head>
+
+<body>
+  <!-- 头部 -->
+  <header id="header">
+    <div class="logo">
+      <h1>jkYMUSIC</h1>
+    </div>
+
+    <!-- 导航 -->
+    <nav>
+      <input type="radio" name="tab" id="home">
+      <input type="radio" name="tab" id="comment">
+      <input type="radio" name="tab" id="envelope">
+      <input type="radio" name="tab" id="heart">
+      <input type="radio" name="tab" id="info">
+      <input type="radio" name="tab" id="user">
+      <label for="home" class="home" onclick="location.href='/jkYMUSIC/index.html';">
+        <a href="/jkYMUSIC/index.html" data-page="index.html"><i class="fa fa-home" aria-hidden="true"></i>首页</a>
+      </label>
+      <label for="comment" class="comment" onclick="location.href='/jkYMUSIC/html/home.html';">
+        <a href="/jkYMUSIC/html/home.html" data-page="home.html"><i class="fa fa-comment" aria-hidden="true"></i>主页</a>
+      </label>
+      <label for="envelope" class="envelope" onclick="location.href='/jkYMUSIC/html/detail1.html';">
+        <a href="/jkYMUSIC/html/detail.html" data-page="detail.html"><i class="fa fa-envelope"
+            aria-hidden="true"></i>详情</a>
+      </label>
+      <label for="heart" class="heart" onclick="location.href='/jkYMUSIC/html/like.html';">
+        <a href="/jkYMUSIC/html/like.html" data-page="like.html"><i class="fa fa-heart" aria-hidden="true"></i>喜欢</a>
+      </label>
+      <label for="info" class="info" onclick="location.href='/jkYMUSIC/html/about.html';">
+        <a href="/jkYMUSIC/html/about.html" data-page="about.html"><i class="fa fa-info-circle"
+            aria-hidden="true"></i>关于</a>
+      </label>
+      <label for="user" class="user" id="loginLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>登录</a>
+      </label>
+      <label for="user" class="user" id="logoutLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>退出登录</a>
+      </label>
+      <div class="tab"></div>
+    </nav>
+
+  </header>
+
+  <!-- 视差效果区域 -->
+  <section>
+    <img src="/jkYMUSIC/assets/images/stars.png" id="stars">
+    <img src="/jkYMUSIC/assets/images/moon.png" id="moon">
+    <img src="/jkYMUSIC/assets/images/mountains_behind.png" id="mountains_behind">
+    <h2 id="text">jkYMUSIC</h2>
+    <a href="#sec" class="btn">探索</a>
+    <img src="/jkYMUSIC/assets/images/mountains_front.png" id="mountains_front">
+  </section>
+
+  <!-- 内容区域 -->
+  <div class="sec" id="sec">
+    <h2>jkYMUSIC</h2><br>
+    <p>jkYMUSIC是一个音乐平台，你可以在jkYMUSIC上听音乐的同时欣赏一下我设计的页面</p>
+    <br><br>
+    <p>这个网站让我至少四天都是两点以后睡觉，希望我所做的可以帮助您放松心情</p>
+    <div id="container">
+      <div class="head"></div>
+      <div class="muzzle"></div>
+      <div class="ears"></div>
+      <div class="body"></div>
+      <div class="paws-front"></div>
+      <div class="paws-back"></div>
+      <div class="details"></div>
+      <div class="tail"></div>
+
+      <!-- zzz -->
+      <div class="sleep">
+        <span class="s1">z</span>
+        <span class="s2">z</span>
+        <span class="s3">z</span>
+        <span class="s4">z</span>
+        <span class="s5">z</span>
+      </div>
+    </div>
+    <a href="/jkYMUSIC/html/login.html" class="btn">开始</a>
+  </div>
+
+  <footer id="footer">
+    <div id="fish-container" class="container"></div>
+  </footer>
+  <!-- 监听滚动 -->
+  <script src="/jkYMUSIC/js/index.js"></script>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js'></script>
+  <script src="/jkYMUSIC/js/common.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <title>注册登录 - jkYMUSIC</title>
+  <link rel="stylesheet" href="/jkYMUSIC/css/base.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/common.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/login.css">
+  <link rel="stylesheet icon" href="/jkYMUSIC/favicon.ico" type="image/x-icon">
+  <link rel='stylesheet' href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prefixfree/1.0.7/prefixfree.min.js"></script>
+</head>
+
+<body>
+  <!-- 头部 -->
+  <header id="header">
+    <div class="logo">
+      <h1>jkYMUSIC</h1>
+    </div>
+
+    <!-- 导航 -->
+    <nav>
+      <input type="radio" name="tab" id="home">
+      <input type="radio" name="tab" id="comment">
+      <input type="radio" name="tab" id="envelope">
+      <input type="radio" name="tab" id="heart">
+      <input type="radio" name="tab" id="info">
+      <input type="radio" name="tab" id="user">
+      <label for="home" class="home" onclick="location.href='/jkYMUSIC/index.html';">
+        <a href="/jkYMUSIC/index.html" data-page="index.html"><i class="fa fa-home" aria-hidden="true"></i>首页</a>
+      </label>
+      <label for="comment" class="comment" onclick="location.href='/jkYMUSIC/html/home.html';">
+        <a href="/jkYMUSIC/html/home.html" data-page="home.html"><i class="fa fa-comment" aria-hidden="true"></i>主页</a>
+      </label>
+      <label for="envelope" class="envelope" onclick="location.href='/jkYMUSIC/html/detail1.html';">
+        <a href="/jkYMUSIC/html/detail1.html" data-page="detail.html"><i class="fa fa-envelope"
+            aria-hidden="true"></i>详情</a>
+      </label>
+      <label for="heart" class="heart" onclick="location.href='/jkYMUSIC/html/like.html';">
+        <a href="/jkYMUSIC/html/like.html" data-page="like.html"><i class="fa fa-heart" aria-hidden="true"></i>喜欢</a>
+      </label>
+      <label for="info" class="info" onclick="location.href='/jkYMUSIC/html/about.html';">
+        <a href="/jkYMUSIC/html/about.html" data-page="about.html"><i class="fa fa-info-circle"
+            aria-hidden="true"></i>关于</a>
+      </label>
+      <label for="user" class="user" id="loginLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>登录</a>
+      </label>
+      <label for="user" class="user" id="logoutLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>退出登录</a>
+      </label>
+      <div class="tab"></div>
+    </nav>
+
+  </header>
+
+  <div class="container">
+    <div class="welcome">
+      <div class="pinkbox">
+        <div class="pinkbox-content">
+          <!-- 注册 -->
+          <div class="signup nodisplay">
+            <h1>Register</h1>
+            <form name="signupForm" autocomplete="off">
+              <input type="text" placeholder="Username" name="username">
+              <input type="email" placeholder="Email" name="email">
+              <input type="password" placeholder="Password" name="password">
+              <input type="password" placeholder="Confirm Password" name="confirmPassword">
+              <button class="button submit">Create Account</button>
+            </form>
+          </div>
+
+          <!-- 登录 -->
+          <div class="signin">
+            <h1>Sign In</h1>
+            <form name="signinForm" class="more-padding" autocomplete="off">
+              <input type="text" placeholder="Username" name="user">
+              <input type="password" placeholder="Password" name="pwd">
+              <div class="checkbox">
+                <input type="checkbox" id="remember" /><label for="remember">Remember Me</label>
+              </div>
+              <button class="buttom sumbit">Login</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="leftbox">
+        <h2 class="title"><i>BLOOM</i>&<br>BOUQUET</h2>
+        <p class="desc">Pick your perfect <i>bouquet</i></p>
+        <img class="flower smaller" src="/jkYMUSIC/assets/images/login2.png" />
+        <p class="account">Have an account?</p>
+        <button class="button" id="signin">Login</button>
+      </div>
+
+      <div class="rightbox">
+        <h2 class="title"><i>BLOOM</i>&<br>BOUQUET</h2>
+        <p class="desc">Pick your perfect <i>bouquet</i></p>
+        <img class="flower" src="/jkYMUSIC/assets/images/login1.png" />
+        <p class="account">Don't have an account?</p>
+        <button class="button" id="signup">Sign Up</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- <footer id="footer">
+    <div id="fish-container" class="container"></div>
+  </footer> -->
+
+
+
+  <!-- partial -->
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js'></script>
+  <script src="/jkYMUSIC/js/login.js"></script>
+  <script src="/jkYMUSIC/js/common.js"></script>
+</body>
+
+</html>

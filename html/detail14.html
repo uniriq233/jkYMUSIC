@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>情人-蔡徐坤</title>
+  <link rel="stylesheet" href="/jkYMUSIC/css/base.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/common.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/detail.css">
+  <link rel="stylesheet icon" href="/jkYMUSIC/favicon.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <link rel='stylesheet' href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+
+<body>
+  <!-- 头部 -->
+  <header id="header">
+    <div class="logo">
+      <h1>jkYMUSIC</h1>
+    </div>
+
+    <!-- 导航 -->
+    <nav>
+      <input type="radio" name="tab" id="home">
+      <input type="radio" name="tab" id="comment">
+      <input type="radio" name="tab" id="envelope">
+      <input type="radio" name="tab" id="heart">
+      <input type="radio" name="tab" id="info">
+      <input type="radio" name="tab" id="user">
+      <label for="home" class="home" onclick="location.href='/jkYMUSIC/index.html';">
+        <a href="/jkYMUSIC/index.html" data-page="index.html"><i class="fa fa-home" aria-hidden="true"></i>首页</a>
+      </label>
+      <label for="comment" class="comment" onclick="location.href='/jkYMUSIC/html/home.html';">
+        <a href="/jkYMUSIC/html/home.html" data-page="home.html"><i class="fa fa-comment" aria-hidden="true"></i>主页</a>
+      </label>
+      <label for="envelope" class="envelope" onclick="location.href='/jkYMUSIC/html/detail1.html';">
+        <a href="/jkYMUSIC/html/detail1.html" data-page="detail.html"><i class="fa fa-envelope"
+            aria-hidden="true"></i>详情</a>
+      </label>
+      <label for="heart" class="heart" onclick="location.href='/jkYMUSIC/html/like.html';">
+        <a href="/jkYMUSIC/html/like.html" data-page="like.html"><i class="fa fa-heart" aria-hidden="true"></i>喜欢</a>
+      </label>
+      <label for="info" class="info" onclick="location.href='/jkYMUSIC/html/about.html';">
+        <a href="/jkYMUSIC/html/about.html" data-page="about.html"><i class="fa fa-info-circle"
+            aria-hidden="true"></i>关于</a>
+      </label>
+      <label for="user" class="user" id="loginLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>登录</a>
+      </label>
+      <label for="user" class="user" id="logoutLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>退出登录</a>
+      </label>
+      <div class="tab"></div>
+    </nav>
+
+  </header>
+
+
+
+  <!-- 主体 -->
+  <main>
+    <!-- 主体侧栏 -->
+    <aside>
+      <!-- 书 -->
+      <div class="book">
+        <div class="back"></div>
+        <div class="page6 r"></div>
+        <div class="page5 l"></div>
+        <div class="page4 r"></div>
+        <div class="page3 l"></div>
+        <div class="page2 r"></div>
+        <div class="page1 l"></div>
+        <div class="front"></div>
+      </div>
+
+      <!-- 侧导航 -->
+      <nav>
+        <ul>
+          <li><a href="#header">顶部</a></li>
+          <li><a href="#cmt">留言板</a></li>
+          <li><a href="#footer">底部</a></li>
+        </ul>
+      </nav>
+
+    </aside>
+
+
+    <!-- 内容 -->
+    <section>
+      <!-- 内容侧栏 -->
+      <aside>
+        <audio src="/jkYMUSIC/assets/audio/蔡徐坤-情人.mp3" muted loop autoplay></audio>
+        <div class="shell">
+          <div class="cover">
+            <img src="/jkYMUSIC/assets/images/14.jpg" alt="情人-蔡徐坤">
+          </div>
+          <div class="info">
+            <div class="title">情人</div>
+            <div class="singer">蔡徐坤</div>
+          </div>
+          <div class="volume-box">
+            <span class="volume-down"><i class="material-icons">remove</i></span>
+            <input type="range" class="volume-range" step="1" value="80" min="0" max="100"
+              oninput="music.volume = this.value/100">
+            <span class="volume-up"><i class="material-icons">add</i></span>
+          </div>
+          <div class="btn-box">
+            <i class="material-icons repeat" onclick="handleRepeat()">repeat</i>
+            <i class="material-icons favorite active" onclick="handleFavorite()">favorite</i>
+            <i class="material-icons volume" onclick="handleVolume()">volume_up</i>
+          </div>
+          <div class="music-box">
+            <input type="range" class="seekbar" step="1" value="0" min="0" max="100" oninput="handleSeekBar()">
+            <audio class="music-element">
+              <source src="/jkYMUSIC/assets/audio/蔡徐坤-情人.mp3">
+            </audio>
+            <span class="current-time">0:0</span><span class="duration">0:0</span>
+            <span class="play" onclick="handlePlay()">
+              <i class="material-icons">play_arrow</i>
+            </span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="right">
+        <!-- 详情 -->
+        <article>
+          <div class="title">
+            <h2>情人</h2>
+            <p>歌手：<i>蔡徐坤</i></p>
+            <p>所属专辑：<i>《情人》</i></p>
+          </div>
+          <div class="content">
+            <p>作词 : 蔡徐坤、丁彥雪</p>
+            <p>作曲 : 蔡徐坤、Max Ulver、Andreas Ringblom、Daniel Schulz</p>
+            <p>制作人 : 蔡徐坤、CHOICE37</p>
+            <br><br><br><br>
+            <p>眼色 是幻覺</p>
+            <p>泳池邊你的身影勾成線</p>
+            <p>溫熱 蔓延</p>
+            <p>多少個午夜肆無忌憚</p>
+            <p>醉夢酣歡</p>
+            <p>無意追逐 無法止步</p>
+            <p>熱度 包圍了我</p>
+            <!-- 展开按钮 +待展开内容容器 -->
+            <div class="expandContent">
+              <p>All I wanna do is fool around</p>
+              <p>我的心在小鹿亂撞</p>
+              <p>從日落到清晨的月光</p>
+              <p>抱你到天亮</p>
+
+              <p>你輕輕一個吻 我瘋狂體會</p>
+              <p>氣氛開始升溫 危險又迷人</p>
+              <p>I really wanna dance tonight</p>
+              <p>Feel a little bit dangerous</p>
+              <p>少了些安全感</p>
+              <p>做我的情人</p>
+              <p>I know you want it</p>
+
+              <p>掉落 人間</p>
+              <p>你像丘比特賜予我的首選</p>
+              <p>靠在 枕邊</p>
+              <p>Ah 光繞過你天使般的臉</p>
+              <p>Ah 這感覺實在太危險</p>
+              <p>能否再對我溫柔一點點</p>
+              <p>不忍心再帶你去冒險</p>
+
+              <p>All I wanna do is fool around</p>
+              <p>我的心在小鹿亂撞</p>
+              <p>從日落到清晨的月光</p>
+              <p>抱你到天亮</p>
+
+              <p>你輕輕一個吻 我瘋狂體會</p>
+              <p>氣氛開始升溫 危險又迷人</p>
+              <p>I really wanna dance tonight</p>
+              <p>Feel a little bit dangerous</p>
+              <p>少了些安全感</p>
+              <p>做我的情人</p>
+              <p>I know you want it</p>
+
+              <p>怪這感覺 狂熱</p>
+              <p>燈光 晃了</p>
+              <p>音樂 放著</p>
+              <p>感受體溫 上升</p>
+              <p>妝 花了</p>
+              <p>你 晃著</p>
+              <p>I know u really wanna</p>
+              <p>You know u really wanna</p>
+
+              <p>你輕輕一個吻 我瘋狂體會</p>
+              <p>氣氛開始升溫 危險又迷人</p>
+              <p>I know you wanna dance tonight</p>
+              <p>Feel a little bit dangerous</p>
+              <p>少了些安全感</p>
+              <p>做我的情人</p>
+              <p>I know you want it</p>
+              <p>Be my lover</p>
+            </div>
+            <a href="#" class="expandBtn">展开 ▼</a>
+          </div>
+        </article>
+
+
+        <!-- 评论 -->
+        <div class="cmt" id="cmt">
+          <div class="messages">
+            <h4>留言板</h4>
+            <div class="form">
+              <input type="text" id="username" placeholder="用户名">
+              <textarea placeholder="留言内容" id="message"></textarea>
+              <i>我还没加敏感词过滤，请不要说脏话哦❤️❤️❤️</i>
+              <button id="submitBtn">留言</button>
+            </div>
+            <div id="messageBoard">
+              <div class="message">
+                <div class="message-info">
+                  <div class="info">
+                    <img src="/jkYMUSIC/assets/images/14.jpg" alt="头像" width="50" height="50">
+                  </div>
+                  <span>发布于:2023/11/07 08:00:00</span>
+                </div>
+                <div class="content">
+                  你好
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+
+  <!-- 底部 -->
+  <footer id="footer">
+    <div id="fish-container" class="container"></div>
+  </footer>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js'></script>
+  <script src="/jkYMUSIC/js/detail.js"></script>
+  <script src="/jkYMUSIC/js/common.js"></script>
+</body>
+
+
+</html>

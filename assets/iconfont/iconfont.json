@@ -1,0 +1,23 @@
+{
+  "id": "5017528",
+  "name": "jkYMUSIc",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "18299196",
+      "name": "前后1",
+      "font_class": "qianhou1",
+      "unicode": "e640",
+      "unicode_decimal": 58944
+    },
+    {
+      "icon_id": "18299204",
+      "name": "前后2",
+      "font_class": "qianhou2",
+      "unicode": "e641",
+      "unicode_decimal": 58945
+    }
+  ]
+}

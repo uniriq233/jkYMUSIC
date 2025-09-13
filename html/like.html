@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的喜欢 - jkYMUSIC</title>
+  <link rel="stylesheet" href="/jkYMUSIC/css/base.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/common.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/like.css">
+  <link rel="stylesheet icon" href="/jkYMUSIC/favicon.ico" type="image/x-icon">
+  <link rel='stylesheet' href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+</head>
+
+<body>
+  <!-- 粒子背景 -->
+  <div id="particles"></div>
+
+  <!-- 流动背景容器 -->
+  <div class="flow-background">
+    <div class="flow-layer"></div>
+    <div class="flow-layer"></div>
+    <div class="flow-layer"></div>
+  </div>
+
+  <!-- 头部 -->
+  <header id="header">
+    <div class="logo">
+      <h1 style="color: #ffffff; text-shadow: 0 0 10px rgba(139, 92, 246, 0.5);">jkYMUSIC</h1>
+    </div>
+
+    <!-- 导航 -->
+    <nav>
+      <input type="radio" name="tab" id="home">
+      <input type="radio" name="tab" id="comment">
+      <input type="radio" name="tab" id="envelope">
+      <input type="radio" name="tab" id="heart">
+      <input type="radio" name="tab" id="info">
+      <input type="radio" name="tab" id="user">
+      <label for="home" class="home" onclick="location.href='/jkYMUSIC/index.html';">
+        <a href="/jkYMUSIC/index.html" data-page="index.html"><i class="fa fa-home" aria-hidden="true"></i>首页</a>
+      </label>
+      <label for="comment" class="comment" onclick="location.href='/jkYMUSIC/html/home.html';">
+        <a href="/jkYMUSIC/html/home.html" data-page="home.html"><i class="fa fa-comment" aria-hidden="true"></i>主页</a>
+      </label>
+      <label for="envelope" class="envelope" onclick="location.href='/jkYMUSIC/html/detail1.html';">
+        <a href="/jkYMUSIC/html/detail1.html" data-page="detail.html"><i class="fa fa-envelope"
+            aria-hidden="true"></i>详情</a>
+      </label>
+      <label for="heart" class="heart" onclick="location.href='/jkYMUSIC/html/like.html';">
+        <a href="/jkYMUSIC/html/like.html" data-page="like.html"><i class="fa fa-heart" aria-hidden="true"></i>喜欢</a>
+      </label>
+      <label for="info" class="info" onclick="location.href='/jkYMUSIC/html/about.html';">
+        <a href="/jkYMUSIC/html/about.html" data-page="about.html"><i class="fa fa-info-circle"
+            aria-hidden="true"></i>关于</a>
+      </label>
+      <label for="user" class="user" id="loginLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>登录</a>
+      </label>
+      <label for="user" class="user" id="logoutLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>退出登录</a>
+      </label>
+      <div class="tab"></div>
+    </nav>
+
+  </header>
+
+  <!-- 主要内容 -->
+  <div class="like-content">
+    <h2>我喜欢的音乐</h2>
+    <div id="likes-container">
+      <!-- 示例喜欢的音乐项目 -->
+      <div class="like-item">
+        <img src="https://picsum.photos/seed/song1/200/200" alt="歌曲封面">
+        <div class="like-item-info">
+          <div class="like-item-title">星空下的约定</div>
+          <div class="like-item-singer">音乐人A</div>
+        </div>
+        <button class="remove-like"><i class="fa fa-heart" aria-hidden="true"></i></button>
+      </div>
+
+      <div class="like-item">
+        <img src="https://picsum.photos/seed/song2/200/200" alt="歌曲封面">
+        <div class="like-item-info">
+          <div class="like-item-title">城市的夜晚</div>
+          <div class="like-item-singer">音乐人B</div>
+        </div>
+        <button class="remove-like"><i class="fa fa-heart" aria-hidden="true"></i></button>
+      </div>
+
+      <div class="like-item">
+        <img src="https://picsum.photos/seed/song3/200/200" alt="歌曲封面">
+        <div class="like-item-info">
+          <div class="like-item-title">回忆的碎片</div>
+          <div class="like-item-singer">音乐人C</div>
+        </div>
+        <button class="remove-like"><i class="fa fa-heart" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="/jkYMUSIC/js/common.js"></script>
+  <script src="/jkYMUSIC/js/like.js"></script>
+</body>
+
+</html>

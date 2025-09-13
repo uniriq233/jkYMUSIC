@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baby-贾斯汀比伯</title>
+  <link rel="stylesheet" href="/jkYMUSIC/css/base.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/common.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/detail.css">
+  <link rel="stylesheet icon" href="/jkYMUSIC/favicon.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <link rel='stylesheet' href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+
+<body>
+  <!-- 头部 -->
+  <header id="header">
+    <div class="logo">
+      <h1>jkYMUSIC</h1>
+    </div>
+
+    <!-- 导航 -->
+    <nav>
+      <input type="radio" name="tab" id="home">
+      <input type="radio" name="tab" id="comment">
+      <input type="radio" name="tab" id="envelope">
+      <input type="radio" name="tab" id="heart">
+      <input type="radio" name="tab" id="info">
+      <input type="radio" name="tab" id="user">
+      <label for="home" class="home" onclick="location.href='/jkYMUSIC/index.html';">
+        <a href="/jkYMUSIC/index.html" data-page="index.html"><i class="fa fa-home" aria-hidden="true"></i>首页</a>
+      </label>
+      <label for="comment" class="comment" onclick="location.href='/jkYMUSIC/html/home.html';">
+        <a href="/jkYMUSIC/html/home.html" data-page="home.html"><i class="fa fa-comment" aria-hidden="true"></i>主页</a>
+      </label>
+      <label for="envelope" class="envelope" onclick="location.href='/jkYMUSIC/html/detail1.html';">
+        <a href="/jkYMUSIC/html/detail1.html" data-page="detail.html"><i class="fa fa-envelope"
+            aria-hidden="true"></i>详情</a>
+      </label>
+      <label for="heart" class="heart" onclick="location.href='/jkYMUSIC/html/like.html';">
+        <a href="/jkYMUSIC/html/like.html" data-page="like.html"><i class="fa fa-heart" aria-hidden="true"></i>喜欢</a>
+      </label>
+      <label for="info" class="info" onclick="location.href='/jkYMUSIC/html/about.html';">
+        <a href="/jkYMUSIC/html/about.html" data-page="about.html"><i class="fa fa-info-circle"
+            aria-hidden="true"></i>关于</a>
+      </label>
+      <label for="user" class="user" id="loginLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>登录</a>
+      </label>
+      <label for="user" class="user" id="logoutLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>退出登录</a>
+      </label>
+      <div class="tab"></div>
+    </nav>
+
+  </header>
+
+
+  <!-- 主体 -->
+  <main>
+    <!-- 主体侧栏 -->
+    <aside>
+      <!-- 书 -->
+      <div class="book">
+        <div class="back"></div>
+        <div class="page6 r"></div>
+        <div class="page5 l"></div>
+        <div class="page4 r"></div>
+        <div class="page3 l"></div>
+        <div class="page2 r"></div>
+        <div class="page1 l"></div>
+        <div class="front"></div>
+      </div>
+
+      <!-- 侧导航 -->
+      <nav>
+        <ul>
+          <li><a href="#header">顶部</a></li>
+          <li><a href="#cmt">留言板</a></li>
+          <li><a href="#footer">底部</a></li>
+        </ul>
+      </nav>
+
+    </aside>
+
+
+    <!-- 内容 -->
+    <section>
+      <!-- 内容侧栏 -->
+      <aside>
+        <audio src="/jkYMUSIC/assets/audio/贾斯汀比伯 - Baby.mp3" muted loop autoplay></audio>
+        <div class="shell">
+          <div class="cover">
+            <img src="/jkYMUSIC/assets/images/13.jpg" alt="贾斯汀比伯 - Baby">
+          </div>
+          <div class="info">
+            <div class="title">Baby</div>
+            <div class="singer">贾斯汀比伯</div>
+          </div>
+          <div class="volume-box">
+            <span class="volume-down"><i class="material-icons">remove</i></span>
+            <input type="range" class="volume-range" step="1" value="80" min="0" max="100"
+              oninput="music.volume = this.value/100">
+            <span class="volume-up"><i class="material-icons">add</i></span>
+          </div>
+          <div class="btn-box">
+            <i class="material-icons repeat" onclick="handleRepeat()">repeat</i>
+            <i class="material-icons favorite active" onclick="handleFavorite()">favorite</i>
+            <i class="material-icons volume" onclick="handleVolume()">volume_up</i>
+          </div>
+          <div class="music-box">
+            <input type="range" class="seekbar" step="1" value="0" min="0" max="100" oninput="handleSeekBar()">
+            <audio class="music-element">
+              <source src="/jkYMUSIC/assets/audio/贾斯汀比伯 - Baby.mp3">
+            </audio>
+            <span class="current-time">0:0</span><span class="duration">0:0</span>
+            <span class="play" onclick="handlePlay()">
+              <i class="material-icons">play_arrow</i>
+            </span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="right">
+        <!-- 详情 -->
+        <article>
+          <div class="title">
+            <h2>Baby</h2>
+            <p>歌手：<i>贾斯汀比伯</i></p>
+            <p>所属专辑：<i>《Baby》</i></p>
+          </div>
+
+          <div class="content">
+            <p>作词/曲:贾斯汀·比伯、卢达·克里斯、
+              The-Dream、Tricky Stewart、克里斯蒂娜·米兰</p>
+            <br><br><br><br>
+            <p>Ohh whooaa</p>
+            <p>Ohh whooaa</p>
+            <p>Ohh whooaa</p>
+            <p>You know you love me</p>
+
+            <p>你知道你爱我</p>
+            <!-- 展开按钮 +待展开内容容器 -->
+            <div class="expandContent">
+              <p>I know you care</p>
+
+              <p>我知道你在意</p>
+
+              <p>Just shout whenever</p>
+
+              <p>只要召唤我</p>
+
+              <p>And I'll be there</p>
+
+              <p>我就会马上出现</p>
+
+              <p>You are my love</p>
+
+              <p>你想要我的爱</p>
+
+              <p>You are my heart</p>
+
+              <p>你想要我的心</p>
+
+              <p>And we would never, ever, ever be apart</p>
+
+              <p>我们将永远永远都不分离</p>
+
+              <p>Are we an item?</p>
+
+              <p>我们是在一起的吧？女孩别再折磨我了</p>
+
+              <p>Girl quit playin'</p>
+
+              <p>女孩别再折磨我了</p>
+
+              <p>We're just friends</p>
+
+              <p>我们只是朋友</p>
+
+              <p>What are you sayin'</p>
+
+              <p>你这么说</p>
+
+              <p>Said there's another, look right in my eyes</p>
+
+              <p>你直视我的眼睛说你的心里有别人了</p>
+
+              <p>My first love broke my heart for the first time</p>
+
+              <p>我的初恋第一次就让我伤心</p>
+
+              <p>And I was like</p>
+
+              <p>我就像</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Baby, baby, baby noo</p>
+
+              <p>宝贝，宝贝，宝贝，不</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>I thought you'd always be mine (mine)</p>
+
+              <p>我还以为你会永远属于我</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Baby, baby, baby noo</p>
+
+              <p>宝贝，宝贝，宝贝，不</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>I thought you'd always be mine (mine)</p>
+
+              <p>我还以为你会永远属于我</p>
+
+              <p>Oh for you, I would've done whatever</p>
+
+              <p>噢，为了你我可以赴汤蹈火</p>
+
+              <p>And I just can't believe we ain't together</p>
+
+              <p>而我无法相信我们竟不能在一起</p>
+
+              <p>And I wanna play it cool</p>
+
+              <p>我想装酷</p>
+
+              <p>But I'm losing you</p>
+
+              <p>但却失去了你</p>
+
+              <p>I'll buy you anything</p>
+
+              <p>我会为你买任何东西</p>
+
+              <p>I'll buy you any ring</p>
+
+              <p>我会为你买任何戒指</p>
+
+              <p>And I'm in pieces</p>
+
+              <p>但现在我却已成碎片</p>
+
+              <p>Baby fix me</p>
+
+              <p>亲爱的请把我修好</p>
+
+              <p>Just shake me till you wake me from this bad dream</p>
+
+              <p>请你把我从这噩梦中摇醒</p>
+
+              <p>I'm goin down, down, down, down</p>
+
+              <p>我变得越来越沮丧</p>
+
+              <p>And I just can't believe my first love won't be around</p>
+
+              <p>我无法相信我的初恋已不在</p>
+
+              <p>And I was like</p>
+
+              <p>现在我就如</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Baby, baby, baby noo</p>
+
+              <p>宝贝，宝贝，宝贝，不</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>I thought you'd always be mine (mine)</p>
+
+              <p>我还以为你会永远属于我</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Baby, baby, baby noo</p>
+
+              <p>宝贝，宝贝，宝贝，不</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>I thought you'd always be mine (mine)</p>
+
+              <p>我还以为你会永远属于我</p>
+
+              <p>Ludacris:</p>
+
+              <p>卢达克里斯</p>
+
+              <p>Luda!</p>
+
+              <p>卢达</p>
+
+              <p>When i was 13</p>
+
+              <p>13岁时</p>
+
+              <p>I had my first love</p>
+
+              <p>我遇到了初恋情人</p>
+
+              <p>There was nobody that could compare to my baby</p>
+
+              <p>没有人能和我的宝贝相比</p>
+
+              <p>And nobody came between us</p>
+
+              <p>没有人可以介入我们之间</p>
+
+              <p>Noone could ever come above</p>
+
+              <p>没有人阻拦我们</p>
+
+              <p>She had me going crazy</p>
+
+              <p>她让我变得疯狂</p>
+
+              <p>Oh i was starstruck</p>
+
+              <p>噢，我就像是个追星族</p>
+
+              <p>She woke me up daily</p>
+
+              <p>她白天能让我清醒</p>
+
+              <p>Dont need no starbucks</p>
+
+              <p>根本不用去星巴克</p>
+
+              <p>She made my heart pound</p>
+
+              <p>她让我心跳加速</p>
+
+              <p>And skip a beat when i see her in the streets and</p>
+
+              <p>当我在街上遇到她时我的心跳就会停一拍</p>
+
+              <p>Andat school, on the playground</p>
+
+              <p>不管在学校还是操场</p>
+
+              <p>But i really wanna see her on the weekend</p>
+
+              <p>但我真的很想和她在周末见面</p>
+
+              <p>She knows she got me dazing</p>
+
+              <p>她知道她让我目眩神迷</p>
+
+              <p>Cause she was so amazing</p>
+
+              <p>因为她是如此美丽</p>
+
+              <p>And now my heart is breaking</p>
+
+              <p>我的心已成碎片</p>
+
+              <p>But i just keep on saying...</p>
+
+              <p>但我还是要不停地说</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>Baby, baby, baby noo</p>
+
+              <p>宝贝，宝贝，宝贝，不</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>I thought you'd always be mine (mine)</p>
+
+              <p>我还以为你会永远属于我</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>Baby, baby, baby noo</p>
+
+              <p>宝贝，宝贝，宝贝，不</p>
+
+              <p>Baby, baby, baby ohh</p>
+
+              <p>宝贝，宝贝，宝贝，噢</p>
+
+              <p>Like</p>
+
+              <p>或许</p>
+
+              <p>I thought you'd always be mine (mine)</p>
+
+              <p>我还以为你会永远属于我</p>
+
+              <p>Yeahh, yeah, yeah</p>
+
+              <p>好吧，好吧，好吧</p>
+
+              <p>Yeahh, yeah, yeah (oh im all gone)</p>
+
+              <p>好吧，好吧，好吧（噢我完全放手了）</p>
+
+              <p>Yeahh, yeah, yeah</p>
+
+              <p>好吧，好吧，好吧</p>
+
+              <p>Yeahh, yeah, yeah (now im all gone)</p>
+
+              <p>好吧，好吧，好吧（现在我完全放手了）</p>
+
+              <p>Yeahh, yeah, yeah</p>
+
+              <p>好吧，好吧，好吧</p>
+
+              <p>Now I'm all gone, gone, gone, gone I'm gone</p>
+
+              <p>现在我完全放手了， 离去，离去，离去，离去，我退出了</p>
+            </div>
+            <a href="#" class="expandBtn">展开 ▼</a>
+          </div>
+        </article>
+
+
+        <!-- 评论 -->
+        <div class="cmt" id="cmt">
+          <div class="messages">
+            <h4>留言板</h4>
+            <div class="form">
+              <input type="text" id="username" placeholder="用户名">
+              <textarea placeholder="留言内容" id="message"></textarea>
+              <i>我还没加敏感词过滤，请不要说脏话哦❤️❤️❤️</i>
+              <button id="submitBtn">留言</button>
+            </div>
+            <div id="messageBoard">
+              <div class="message">
+                <div class="message-info">
+                  <div class="info">
+                    <img src="/jkYMUSIC/assets/images/12.jpg" alt="头像" width="50" height="50">
+                  </div>
+                  <span>发布于:2023/11/07 08:00:00</span>
+                </div>
+                <div class="content">
+                  你好
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+
+  <!-- 底部 -->
+  <footer id="footer">
+    <div id="fish-container" class="container"></div>
+  </footer>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js'></script>
+  <script src="/jkYMUSIC/js/detail.js"></script>
+  <script src="/jkYMUSIC/js/common.js"></script>
+</body>
+
+
+</html>

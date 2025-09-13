@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>主页 - jkYMUSIC</title>
+  <link rel="stylesheet" href="/jkYMUSIC/css/base.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/home.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/common.css">
+  <link rel="stylesheet" href="/jkYMUSIC/assets/iconfont/iconfont.css">
+  <link rel="stylesheet icon" href="/jkYMUSIC/favicon.ico" type="image/x-icon">
+  <link rel='stylesheet' href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+
+</head>
+
+<body>
+  <!-- 头部 -->
+  <header id="header">
+    <div class="logo">
+      <h1>jkYMUSIC</h1>
+    </div>
+
+    <!-- 导航 -->
+    <nav>
+      <input type="radio" name="tab" id="home">
+      <input type="radio" name="tab" id="comment">
+      <input type="radio" name="tab" id="envelope">
+      <input type="radio" name="tab" id="heart">
+      <input type="radio" name="tab" id="info">
+      <input type="radio" name="tab" id="user">
+      <label for="home" class="home" onclick="location.href='/jkYMUSIC/index.html';">
+        <a href="/jkYMUSIC/index.html" data-page="index.html"><i class="fa fa-home" aria-hidden="true"></i>首页</a>
+      </label>
+      <label for="comment" class="comment" onclick="location.href='/jkYMUSIC/html/home.html';">
+        <a href="/jkYMUSIC/html/home.html" data-page="home.html"><i class="fa fa-comment" aria-hidden="true"></i>主页</a>
+      </label>
+      <label for="envelope" class="envelope" onclick="location.href='/jkYMUSIC/html/detail1.html';">
+        <a href="/jkYMUSIC/html/detail1.html" data-page="detail.html"><i class="fa fa-envelope"
+            aria-hidden="true"></i>详情</a>
+      </label>
+      <label for="heart" class="heart" onclick="location.href='/jkYMUSIC/html/like.html';">
+        <a href="/jkYMUSIC/html/like.html" data-page="like.html"><i class="fa fa-heart" aria-hidden="true"></i>喜欢</a>
+      </label>
+      <label for="info" class="info" onclick="location.href='/jkYMUSIC/html/about.html';">
+        <a href="/jkYMUSIC/html/about.html" data-page="about.html"><i class="fa fa-info-circle"
+            aria-hidden="true"></i>关于</a>
+      </label>
+      <label for="user" class="user" id="loginLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>登录</a>
+      </label>
+      <label for="user" class="user" id="logoutLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>退出登录</a>
+      </label>
+      <div class="tab"></div>
+    </nav>
+
+  </header>
+
+  <div class="shell">
+    <div class="shell_body">
+      <div class="button">
+        <div class="prev"><i class="iconfont icon-qianhou1"></i></div>
+        <div class="next"><i class="iconfont icon-qianhou2"></i></div>
+      </div>
+      <div class="shell_slider">
+
+        <!-- 第1个item -->
+        <div class="item">
+          <a href="/jkYMUSIC/detail.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>素颜</h1>
+                <span>许嵩</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <!-- 音频元素：自动循环播放 -->
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/许嵩-素颜.mp3" preload="auto" loop></audio>
+          </a>
+        </div>
+
+        <!-- 第2个item -->
+        <div class="item">
+          <a href="/jkYMUSIC/detail2.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>反方向的钟</h1>
+                <span>周杰伦</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/周杰伦 - 反方向的钟.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <!-- 第3个item -->
+        <div class="item">
+          <a href="/jkYMUSIC/detail3.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>七里香</h1>
+                <span>周杰伦</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/周杰伦+-+七里香.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <!-- 第4个item -->
+        <div class="item">
+          <a href="/jkYMUSIC/detail4.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>晴天</h1>
+                <span>周杰伦</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/周杰伦+-+晴天.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail5.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>稻香</h1>
+                <span>周杰伦</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/周杰伦-稻香.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail6.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>大城小爱</h1>
+                <span>王力宏</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/王力宏 - 大城小爱.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail7.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>爱你</h1>
+                <span>王心凌</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/王心凌-爱你 (DJ版).mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail8.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>欧若拉</h1>
+                <span>张韶涵</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/张韶涵-欧若拉.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail9.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>老男孩</h1>
+                <span>筷子兄弟</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/筷子兄弟 - 老男孩.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail10.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>小情歌</h1>
+                <span>苏打绿</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/苏打绿-小情歌.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail11.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>看得最远的地方</h1>
+                <span>张韶涵-王源</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/看得最远的地方.-张韶涵.王源.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail12.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>脸红的思春期</h1>
+                <span>BOL4</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/BOL4 - 脸红的思春期You (=I).mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail13.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>Baby</h1>
+                <span>贾斯汀比伯</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/贾斯汀比伯 - Baby.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail14.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>情人</h1>
+                <span>蔡徐坤</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/蔡徐坤-情人.mp3" preload="auto" loop>
+          </a>
+        </div>
+
+        <div class="item">
+          <a href="/jkYMUSIC/detail15.html" class="item-link">
+            <div class="frame">
+              <div class="box front">
+                <h1>最后一哈</h1>
+                <span>沐源鸽</span>
+              </div>
+              <div class="box left"></div>
+              <div class="box right"></div>
+            </div>
+            <audio class="item-audio" src="/jkYMUSIC/assets/audio/沐源鸽-最后一哈.mp3" preload="auto" loop>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/jkYMUSIC/js/home.js"></script>
+  <script src="/jkYMUSIC/js/common.js"></script>
+</body>
+
+</html>

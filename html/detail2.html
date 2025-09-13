@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>反方向的钟 - 周杰伦</title>
+  <link rel="stylesheet" href="/jkYMUSIC/css/base.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/common.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/detail.css">
+  <link rel="stylesheet icon" href="/jkYMUSIC/favicon.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <link rel='stylesheet' href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+
+<body>
+  <!-- 头部 -->
+  <header id="header">
+    <div class="logo">
+      <h1>jkYMUSIC</h1>
+    </div>
+
+    <!-- 导航 -->
+    <nav>
+      <input type="radio" name="tab" id="home">
+      <input type="radio" name="tab" id="comment">
+      <input type="radio" name="tab" id="envelope">
+      <input type="radio" name="tab" id="heart">
+      <input type="radio" name="tab" id="info">
+      <input type="radio" name="tab" id="user">
+      <label for="home" class="home" onclick="location.href='/jkYMUSIC/index.html';">
+        <a href="/jkYMUSIC/index.html" data-page="index.html"><i class="fa fa-home" aria-hidden="true"></i>首页</a>
+      </label>
+      <label for="comment" class="comment" onclick="location.href='/jkYMUSIC/html/home.html';">
+        <a href="/jkYMUSIC/html/home.html" data-page="home.html"><i class="fa fa-comment" aria-hidden="true"></i>主页</a>
+      </label>
+      <label for="envelope" class="envelope" onclick="location.href='/jkYMUSIC/html/detail1.html';">
+        <a href="/jkYMUSIC/html/detail1.html" data-page="detail.html"><i class="fa fa-envelope"
+            aria-hidden="true"></i>详情</a>
+      </label>
+      <label for="heart" class="heart" onclick="location.href='/jkYMUSIC/html/like.html';">
+        <a href="/jkYMUSIC/html/like.html" data-page="like.html"><i class="fa fa-heart" aria-hidden="true"></i>喜欢</a>
+      </label>
+      <label for="info" class="info" onclick="location.href='/jkYMUSIC/html/about.html';">
+        <a href="/jkYMUSIC/html/about.html" data-page="about.html"><i class="fa fa-info-circle"
+            aria-hidden="true"></i>关于</a>
+      </label>
+      <label for="user" class="user" id="loginLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>登录</a>
+      </label>
+      <label for="user" class="user" id="logoutLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>退出登录</a>
+      </label>
+      <div class="tab"></div>
+    </nav>
+
+  </header>
+
+
+
+  <!-- 主体 -->
+  <main>
+    <!-- 主体侧栏 -->
+    <aside>
+      <!-- 书 -->
+      <div class="book">
+        <div class="back"></div>
+        <div class="page6 r"></div>
+        <div class="page5 l"></div>
+        <div class="page4 r"></div>
+        <div class="page3 l"></div>
+        <div class="page2 r"></div>
+        <div class="page1 l"></div>
+        <div class="front"></div>
+      </div>
+
+      <!-- 侧导航 -->
+      <nav>
+        <ul>
+          <li><a href="#header">顶部</a></li>
+          <li><a href="#cmt">留言板</a></li>
+          <li><a href="#footer">底部</a></li>
+        </ul>
+      </nav>
+
+    </aside>
+
+
+    <!-- 内容 -->
+    <section>
+      <!-- 内容侧栏 -->
+      <aside>
+        <audio src="/jkYMUSIC/assets/audio/周杰伦 - 反方向的钟.mp3" muted loop autoplay></audio>
+        <div class="shell">
+          <div class="cover">
+            <img src="/jkYMUSIC/assets/images/02.jpg" alt="">
+          </div>
+          <div class="info">
+            <div class="title">反方向的钟</div>
+            <div class="singer">周杰伦</div>
+          </div>
+          <div class="volume-box">
+            <span class="volume-down"><i class="material-icons">remove</i></span>
+            <input type="range" class="volume-range" step="1" value="80" min="0" max="100"
+              oninput="music.volume = this.value/100">
+            <span class="volume-up"><i class="material-icons">add</i></span>
+          </div>
+          <div class="btn-box">
+            <i class="material-icons repeat" onclick="handleRepeat()">repeat</i>
+            <i class="material-icons favorite active" onclick="handleFavorite()">favorite</i>
+            <i class="material-icons volume" onclick="handleVolume()">volume_up</i>
+          </div>
+          <div class="music-box">
+            <input type="range" class="seekbar" step="1" value="0" min="0" max="100" oninput="handleSeekBar()">
+            <audio class="music-element">
+              <source src="/jkYMUSIC/assets/audio/周杰伦 - 反方向的钟.mp3">
+            </audio>
+            <span class="current-time">0:0</span><span class="duration">0:0</span>
+            <span class="play" onclick="handlePlay()">
+              <i class="material-icons">play_arrow</i>
+            </span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="right">
+        <!-- 详情 -->
+        <article>
+          <div class="title">
+            <h2>反方向的钟</h2>
+            <p>歌手：<i>周杰伦</i></p>
+            <p>所属专辑：<i>《Jay》</i></p>
+          </div>
+
+          <div class="content">
+            <p>作词 : 方文山</p>
+            <p>作曲 : 周杰伦</p>
+            <p>编曲 : 周杰伦</p>
+            <p>制作人 : 周杰伦</p>
+            <br><br><br><br>
+            <p>ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏ</p>
+            <p>ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐ</p>
+            <p>ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏ</p>
+            <p>ㄅㄆㄇㄈㄉㄊㄋㄌ</p>
+            <p>迷迷蒙蒙 你给的梦</p>
+            <p>出现裂缝 隐隐作痛</p>
+            <p>怎么沟通你都没空</p>
+            <p>说我不懂 说了没用</p>
+            <p>他的笑容 有何不同</p>
+            <p>在你心中 我不再受宠</p>
+            <!-- 展开按钮 +待展开内容容器 -->
+            <div class="expandContent">
+              <p>我的天空 是雨是风 还是彩虹</p>
+              <p>你在操纵</p>
+              <p>恨自己真的没用情绪激动</p>
+              <p>一颗心到现在还在抽痛</p>
+              <p>还为分手前那句抱歉在感动</p>
+              <p>穿梭时间的画面的钟</p>
+              <p>从反方向 开始移动</p>
+              <p>回到当初爱你的时空</p>
+              <p>停格内容 不忠</p>
+              <p>所有回忆对着我进攻</p>
+              <p>我的伤口 被你拆封</p>
+              <p>誓言太沉重泪被纵容</p>
+              <p>脸上汹涌 失控</p>
+              <p>城市霓虹 不安跳动</p>
+              <p>染红夜空 过去种种</p>
+              <p>像一场梦 不敢去碰</p>
+              <p>一想就痛 心碎内容</p>
+              <p>每一秒钟 都有不同</p>
+              <p>你不懂 连一句珍重</p>
+              <p>也有苦衷 也不想送</p>
+              <p>寒风中 废墟烟囱</p>
+              <p>停止转动 一切落空</p>
+              <p>在人海中盲目跟从</p>
+              <p>别人的梦 全面放纵</p>
+              <p>恨没有用 疗伤止痛</p>
+              <p>不再感动 没有梦</p>
+              <p>痛不知轻重</p>
+              <p>泪水鲜红 全面放纵</p>
+              <p>恨自己真的没用情绪激动</p>
+              <p>一颗心到现在还在抽痛</p>
+              <p>还为分手前那句抱歉在感动</p>
+              <p>穿梭时间的画面的钟</p>
+              <p>从反方向 开始移动</p>
+              <p>回到当初爱你的时空</p>
+              <p>停格内容 不忠</p>
+              <p>所有回忆对着我进攻</p>
+              <p>我的伤口 被你拆封</p>
+              <p>誓言太沉重泪被纵容</p>
+              <p>脸上汹涌 失控</p>
+              <p>穿梭时间的画面的钟</p>
+              <p>从反方向 开始移动</p>
+              <p>回到当初爱你的时空</p>
+              <p>停格内容 不忠</p>
+              <p>所有回忆对着我进攻</p>
+            </div>
+            <a href="#" class="expandBtn">展开 ▼</a>
+
+          </div>
+
+        </article>
+
+
+        <!-- 评论 -->
+        <div class="cmt" id="cmt">
+          <div class="messages">
+            <h4>留言板</h4>
+            <div class="form">
+              <input type="text" id="username" placeholder="用户名">
+              <textarea placeholder="留言内容" id="message"></textarea>
+              <i>我还没加敏感词过滤，请不要说脏话哦❤️❤️❤️</i>
+              <button id="submitBtn">留言</button>
+            </div>
+            <div id="messageBoard">
+              <div class="message">
+                <div class="message-info">
+                  <div class="info">
+                    <img src="/jkYMUSIC/assets/images/02.jpg" alt="头像" width="50" height="50">
+                  </div>
+                  <span>发布于:2023/11/07 08:00:00</span>
+                </div>
+                <div class="content">
+                  你好
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+
+  <!-- 底部 -->
+  <footer id="footer">
+    <div id="fish-container" class="container"></div>
+  </footer>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js'></script>
+  <script src="/jkYMUSIC/js/detail.js"></script>
+  <script src="/jkYMUSIC/js/common.js"></script>
+</body>
+
+
+</html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>大城小爱-王力宏</title>
+  <link rel="stylesheet" href="/jkYMUSIC/css/base.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/common.css">
+  <link rel="stylesheet" href="/jkYMUSIC/css/detail.css">
+  <link rel="stylesheet icon" href="/jkYMUSIC/favicon.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <link rel='stylesheet' href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+
+<body>
+  <!-- 头部 -->
+  <header id="header">
+    <div class="logo">
+      <h1>jkYMUSIC</h1>
+    </div>
+
+    <!-- 导航 -->
+    <nav>
+      <input type="radio" name="tab" id="home">
+      <input type="radio" name="tab" id="comment">
+      <input type="radio" name="tab" id="envelope">
+      <input type="radio" name="tab" id="heart">
+      <input type="radio" name="tab" id="info">
+      <input type="radio" name="tab" id="user">
+      <label for="home" class="home" onclick="location.href='/jkYMUSIC/index.html';">
+        <a href="/jkYMUSIC/index.html" data-page="index.html"><i class="fa fa-home" aria-hidden="true"></i>首页</a>
+      </label>
+      <label for="comment" class="comment" onclick="location.href='/jkYMUSIC/html/home.html';">
+        <a href="/jkYMUSIC/html/home.html" data-page="home.html"><i class="fa fa-comment" aria-hidden="true"></i>主页</a>
+      </label>
+      <label for="envelope" class="envelope" onclick="location.href='/jkYMUSIC/html/detail1.html';">
+        <a href="/jkYMUSIC/html/detail1.html" data-page="detail.html"><i class="fa fa-envelope"
+            aria-hidden="true"></i>详情</a>
+      </label>
+      <label for="heart" class="heart" onclick="location.href='/jkYMUSIC/html/like.html';">
+        <a href="/jkYMUSIC/html/like.html" data-page="like.html"><i class="fa fa-heart" aria-hidden="true"></i>喜欢</a>
+      </label>
+      <label for="info" class="info" onclick="location.href='/jkYMUSIC/html/about.html';">
+        <a href="/jkYMUSIC/html/about.html" data-page="about.html"><i class="fa fa-info-circle"
+            aria-hidden="true"></i>关于</a>
+      </label>
+      <label for="user" class="user" id="loginLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>登录</a>
+      </label>
+      <label for="user" class="user" id="logoutLink" onclick="location.href='/jkYMUSIC/html/login.html';">
+        <a href="/jkYMUSIC/html/login.html"><i class="fa fa-user" aria-hidden="true"></i>退出登录</a>
+      </label>
+      <div class="tab"></div>
+    </nav>
+
+  </header>
+
+
+  <!-- 主体 -->
+  <main>
+    <!-- 主体侧栏 -->
+    <aside>
+      <!-- 书 -->
+      <div class="book">
+        <div class="back"></div>
+        <div class="page6 r"></div>
+        <div class="page5 l"></div>
+        <div class="page4 r"></div>
+        <div class="page3 l"></div>
+        <div class="page2 r"></div>
+        <div class="page1 l"></div>
+        <div class="front"></div>
+      </div>
+
+      <!-- 侧导航 -->
+      <nav>
+        <ul>
+          <li><a href="#header">顶部</a></li>
+          <li><a href="#cmt">留言板</a></li>
+          <li><a href="#footer">底部</a></li>
+        </ul>
+      </nav>
+
+    </aside>
+
+
+    <!-- 内容 -->
+    <section>
+      <!-- 内容侧栏 -->
+      <aside>
+        <audio src="/jkYMUSIC/assets/audio/王力宏 - 大城小爱.mp3" muted loop autoplay></audio>
+        <div class="shell">
+          <div class="cover">
+            <img src="/jkYMUSIC/assets/images/06.jpg" alt="">
+          </div>
+          <div class="info">
+            <div class="title">大城小爱</div>
+            <div class="singer">王力宏</div>
+          </div>
+          <div class="volume-box">
+            <span class="volume-down"><i class="material-icons">remove</i></span>
+            <input type="range" class="volume-range" step="1" value="80" min="0" max="100"
+              oninput="music.volume = this.value/100">
+            <span class="volume-up"><i class="material-icons">add</i></span>
+          </div>
+          <div class="btn-box">
+            <i class="material-icons repeat" onclick="handleRepeat()">repeat</i>
+            <i class="material-icons favorite active" onclick="handleFavorite()">favorite</i>
+            <i class="material-icons volume" onclick="handleVolume()">volume_up</i>
+          </div>
+          <div class="music-box">
+            <input type="range" class="seekbar" step="1" value="0" min="0" max="100" oninput="handleSeekBar()">
+            <audio class="music-element">
+              <source src="/jkYMUSIC/assets/audio/王力宏 - 大城小爱.mp3">
+            </audio>
+            <span class="current-time">0:0</span><span class="duration">0:0</span>
+            <span class="play" onclick="handlePlay()">
+              <i class="material-icons">play_arrow</i>
+            </span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="right">
+        <!-- 详情 -->
+        <article>
+          <div class="title">
+            <h2>大城小爱</h2>
+            <p>歌手：<i>王力宏</i></p>
+            <p>所属专辑：<i>《大城小爱》</i></p>
+          </div>
+
+          <div class="content">
+            <p>作词 : 王力宏</p>
+            <p>作曲 : 王力宏</p>
+            <p>编曲 : 王力宏</p>
+            <br><br><br><br>
+            <p>乌黑的发尾 盘成一个圈</p>
+            <p>缠绕所有对你的眷恋</p>
+            <p>隔着半透明门帘</p>
+            <p>嘴里说的语言 完全没有欺骗</p>
+            <p>屋顶灰色瓦片 安静的画面</p>
+            <p>灯火是你美丽那张脸</p>
+            <p>终于找到所有流浪的终点</p>
+            <!-- 展开按钮 +待展开内容容器 -->
+            <div class="expandContent">
+              <p>你的微笑结束了疲倦</p>
+              <p>千万不要说天长地久</p>
+              <p>免得你觉得我不切实际</p>
+              <p>想多么简单就多么简单</p>
+              <p>是妈妈告诉我的哲理</p>
+              <p>脑袋都是你 心里都是你</p>
+              <p>小小的爱在大城里好甜蜜</p>
+              <p>念的都是你 全部都是你</p>
+              <p>小小的爱在大城里只为你倾心</p>
+              <p>乌黑的发尾 盘成一个圈</p>
+              <p>缠绕所有对你的眷恋</p>
+              <p>终于找到所有流浪的终点</p>
+              <p>你的微笑结束了疲倦</p>
+              <p>千万不要说天长地久</p>
+              <p>免得你觉得我不切实际</p>
+              <p>想多么简单就多么简单</p>
+              <p>让我大声的对你说</p>
+              <p>I'm thinking of you</p>
+              <p>脑袋都是你 心里都是你</p>
+              <p>小小的爱在大城里好甜蜜</p>
+              <p>念的都是你 全部都是你</p>
+              <p>小小的爱在大城里只为你倾心</p>
+              <p>那回程的票根你留做纪念</p>
+              <p>不必害怕面对离别</p>
+              <p>Oh 剪掉一束头发 让我放在胸前</p>
+              <p>走到哪里都有你陪</p>
+              <p>相随</p>
+              <p>脑袋都是你 心里都是你</p>
+              <p>小小的爱在大城里好甜蜜</p>
+              <p>念的都是你 全部都是你</p>
+              <p>小小的爱在大城里只为你倾心</p>
+              <p>脑袋都是你 心里都是你</p>
+              <p>小小的爱在大城里好甜蜜</p>
+              <p>Oh 念的都是你 全部都是你</p>
+              <p>小小的爱在大城里只为你倾心</p>
+              <p>啦啦啦啦啦...</p>
+              <p>乌黑的发尾 盘成一个圈</p>
+              <p>缠绕所有对你的眷恋</p>
+              <p>那一种寸步不离的感觉</p>
+              <p>我知道这叫做永远</p>
+            </div>
+            <a href="#" class="expandBtn">展开 ▼</a>
+
+          </div>
+
+        </article>
+
+
+        <!-- 评论 -->
+        <div class="cmt" id="cmt">
+          <div class="messages">
+            <h4>留言板</h4>
+            <div class="form">
+              <input type="text" id="username" placeholder="用户名">
+              <textarea placeholder="留言内容" id="message"></textarea>
+              <i>我还没加敏感词过滤，请不要说脏话哦❤️❤️❤️</i>
+              <button id="submitBtn">留言</button>
+            </div>
+            <div id="messageBoard">
+              <div class="message">
+                <div class="message-info">
+                  <div class="info">
+                    <img src="/jkYMUSIC/assets/images/06.jpg" alt="头像" width="50" height="50">
+                  </div>
+                  <span>发布于:2023/11/07 08:00:00</span>
+                </div>
+                <div class="content">
+                  你好
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+
+  <!-- 底部 -->
+  <footer id="footer">
+    <div id="fish-container" class="container"></div>
+  </footer>
+  <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js'></script>
+  <script src="/jkYMUSIC/js/detail.js"></script>
+  <script src="/jkYMUSIC/js/common.js"></script>
+</body>
+
+
+</html>
